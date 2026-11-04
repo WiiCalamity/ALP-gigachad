@@ -1,2 +1,2 @@
 #!/bin/bash
-jupyter notebook && printf "Started!!"
+jupyter notebook stop
